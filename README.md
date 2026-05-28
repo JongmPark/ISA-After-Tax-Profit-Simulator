@@ -2,6 +2,10 @@
 
 This project is a static simulator that compares the **after-tax net profit** of an AI-managed (robo-advisor) ISA account versus a self-managed account over a **3-year holding period**.
 
+<img width="1346" height="740" alt="image" src="https://github.com/user-attachments/assets/e62f4e51-94de-414a-83bd-397ad02c012f" />
+
+
+
 ## Key Features
 
 - Compare final portfolio value between ISA and self-managed accounts
