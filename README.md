@@ -25,9 +25,8 @@ This project is a static simulator that compares the **after-tax net profit** of
 - Trading commission: applied per trade as a percentage
 - Self-managed account: includes dividend tax and capital gains tax assumptions
 
-## Project Structure
 
-
+-----------------------------------------------------------------------------------------------------------------
 
 
 
